@@ -1,0 +1,10 @@
+{
+  "name": "horeca-supply-bot",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0"
+  }
+}
